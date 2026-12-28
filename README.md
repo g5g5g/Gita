@@ -35,60 +35,57 @@
 
 ## 📸 Скриншоты
 
-### Главный экран — «Каверы и сессии»
+### Живые скриншоты библиотеки и студии
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/screenshots/hub-cards.png" alt="Gita — главный экран (сетка карточек)" /><br />
-      <sub><b>Сетка карточек</b> — «Продолжить сессию», кольца прогресса, мини-волны, 20 иконок и hardware-виджеты в сайдбаре</sub>
+      <img src="docs/screenshots/user-hub-cards.jpg" alt="Gita — главный экран (сетка карточек с реальными обложками)" /><br />
+      <sub><b>Карточки проектов</b> — реальные скачанные обложки треков, встроенные иконки, прогресс-кольца и мини-волны</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/screenshots/hub-table.png" alt="Gita — главный экран (табличный режим)" /><br />
-      <sub><b>Табличный режим</b> — компактный список проектов со строем, BPM, статусом, дублями и быстрым редактированием</sub>
+      <img src="docs/screenshots/user-hub-table.png" alt="Gita — главный экран (табличный режим с REAPER LIVE)" /><br />
+      <sub><b>Табличный режим</b> — реальная библиотека с обложками, статусами, дублями и живым подключением <code>REAPER LIVE</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/screenshots/user-studio-paper.png" alt="Gita — студия (тёплая бумага и реальная WAV-волна)" /><br />
+      <sub><b>Студия (тёплая бумага <code>#EAE7E0</code>)</b> — реальная декодированная <code>WAV</code>-волна, кликабельные секции и <code>REAPER LIVE</code></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/screenshots/user-settings.jpg" alt="Gita — настройки и подключение REAPER" /><br />
+      <sub><b>Настройки и REAPER</b> — автосвёрнутая инструкция (<code>Выполнено</code>), аудиовходы, <code>.RfxChain</code> и горячие клавиши</sub>
     </td>
   </tr>
 </table>
 
-### Рабочая студия — «Studio»
+### Дополнительные экраны студии
 
 <table>
   <tr>
     <td width="50%" align="center">
       <img src="docs/screenshots/studio-dark.png" alt="Gita — студия (тёмная тема табов)" /><br />
-      <sub><b>Тёмный холст табов</b> — разная толщина струн, заметки на тактах, светящийся курсор, отдельная линейка и спокойная синяя волна</sub>
+      <sub><b>Тёмный холст табов</b> — разная толщина струн, цветные заметки на тактах, светящийся курсор и спокойная синяя волна</sub>
     </td>
-    <td width="50%" align="center">
-      <img src="docs/screenshots/studio-paper.png" alt="Gita — студия (тёплая бумага и обрезка)" /><br />
-      <sub><b>Тёплая бумага (<code>#EAE7E0</code>)</b> — обрезанная секция <i>Chorus (такты 13–16)</i> с затемнением остальных тактов</sub>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" align="center">
       <img src="docs/screenshots/studio-tuner.png" alt="Gita — хроматический тюнер" /><br />
       <sub><b>Хроматический тюнер</b> — открывается кликом по бейджу строя (<code>-50..0..+50 ct</code>, целевые струны, выбор входа)</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center">
       <img src="docs/screenshots/studio-countdown.png" alt="Gita — Count-in HUD" /><br />
       <sub><b>Count-in HUD</b> — полупрозрачная стеклянная карточка отсчёта поверх табов перед стартом записи</sub>
     </td>
-  </tr>
-</table>
-
-### Редактирование карточки и настройки
-
-<table>
-  <tr>
     <td width="50%" align="center">
       <img src="docs/screenshots/edit-card.png" alt="Gita — редактирование карточки и 20 иконок" /><br />
       <sub><b>Редактор карточки</b> — загрузка своего фото, 20 встроенных иконок, 8 градиентов, BPM, строй и статус</sub>
     </td>
-    <td width="50%" align="center">
-      <img src="docs/screenshots/settings.png" alt="Gita — настройки и интеграция REAPER" /><br />
-      <sub><b>Настройки и REAPER</b> — автосворачиваемая инструкция при подключении, аудиовходы, <code>.RfxChain</code>, хоткеи и <code>yt-dlp</code></sub>
-    </td>
   </tr>
 </table>
+
+> <sub>На первых живых скриншотах выше в заголовке окна ещё видно прежнее рабочее название <code>CoverFlow</code> — в текущей сборке приложение уже переименовано в <b>Gita</b>.</sub>
 
 ---
 
